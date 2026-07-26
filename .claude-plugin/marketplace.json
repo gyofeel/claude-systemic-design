@@ -1,0 +1,21 @@
+{
+  "name": "claude-systemic-design",
+  "metadata": {
+    "description": "Systemic design cycle: causal loop map → leverage points → stakeholder falsification → interventions → re-observation for side effects."
+  },
+  "owner": {
+    "name": "gyofeel"
+  },
+  "plugins": [
+    {
+      "name": "systemic-design",
+      "description": "Turn a problem that keeps coming back into a feedback structure you can act on: map it as a causal loop diagram, rank where to intervene using Meadows' twelve leverage points, falsify the map against how people actually see the situation, design interventions that name the exact link they change, and come back after the change to catch the side effects it created.",
+      "author": {
+        "name": "gyofeel"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/gyofeel/claude-systemic-design"
+    }
+  ]
+}

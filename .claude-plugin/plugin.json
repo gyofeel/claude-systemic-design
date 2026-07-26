@@ -1,0 +1,21 @@
+{
+  "name": "systemic-design",
+  "version": "0.1.0",
+  "description": "Interview-driven systemic design cycle (Ryan, 2014) merging systems thinking and design thinking: map the feedback structure as a causal loop diagram, rank leverage points with Meadows' twelve, falsify it against stakeholder worldviews, design verifiable interventions, then re-enter later to catch side effects.",
+  "author": {
+    "name": "gyofeel"
+  },
+  "homepage": "https://github.com/gyofeel/claude-systemic-design",
+  "repository": "https://github.com/gyofeel/claude-systemic-design",
+  "license": "MIT",
+  "keywords": [
+    "systemic-design",
+    "systems-thinking",
+    "design-thinking",
+    "causal-loop-diagram",
+    "leverage-points",
+    "feedback-loops",
+    "system-archetypes",
+    "problem-solving"
+  ]
+}
