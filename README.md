@@ -21,7 +21,7 @@ You describe what's going on, and the skill maps it as a **feedback structure** 
 3. **Intervention design** — two or more options per leverage point, spread across tiers, each carrying its second-order effects, the worldview it ignores, a verification method, and an expected delay.
 4. **Re-observation** *(separate entry, weeks later)* — what improved, what got worse instead, which new loops appeared, and a verdict: close the cycle or go back to stage 3, 2, or 1.
 
-Deliverable: a Markdown report or an interactive HTML artifact. Re-observation updates the same file, so the cycle history accumulates in one place.
+Deliverable: a Markdown report or a Pdf artifact. Re-observation updates the same file, so the cycle history accumulates in one place.
 
 ## Install
 
